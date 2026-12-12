@@ -14,14 +14,14 @@ x install cheznav
 
 ## Code insight
 
-Total: **5,304** lines of code across **37** files in the top 5 languages.
+Total: **5,831** lines of code across **46** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,725 | 41 | 599 | 22 |
-| Svg | 2,509 | 11 | 77 | 11 |
+| Python | 3,254 | 49 | 745 | 31 |
+| Svg | 2,507 | 11 | 77 | 11 |
 | Toml | 70 | 3 | 11 | 2 |
-| Markdown | 0 | 97 | 45 | 2 |
+| Markdown | 0 | 108 | 52 | 2 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **5,304** lines of code across **37** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.0` (2026-06-15)
-- **Last commit**: 2026-07-23
+- **Latest**: `v0.4.0` (2026-12-12)
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **5,304** lines of code across **37** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 7 · **Open PRs**: 1 · **Closed issues**: 1 · **Open issues**: 8 · **Commits**: 27
+- **Releases**: 5 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 37
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 7 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 7 | 0 |
-| last180d | 2026-06-14 | 1 | 2 | 1 | 0 | 8 | 2 |
-| 360d | 2025-12-16 | 4 | 7 | 1 | 1 | 8 | 27 |
-| last720d | 2024-12-21 | 4 | 7 | 1 | 1 | 8 | 27 |
+| 30d | 2026-11-12 | 1 | 2 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-13 | 1 | 2 | 0 | 5 | 2 | 8 |
+| 90d | 2026-09-13 | 1 | 2 | 0 | 5 | 2 | 8 |
+| last180d | 2026-06-15 | 2 | 5 | 0 | 6 | 2 | 12 |
+| 360d | 2025-12-17 | 5 | 10 | 0 | 7 | 2 | 37 |
+| last720d | 2024-12-22 | 5 | 10 | 0 | 7 | 2 | 37 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for cheznav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:59:37Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:52:31Z._
