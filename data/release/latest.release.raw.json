@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/djetelina/cheznav/releases/339477897",
-  "assets_url": "https://api.github.com/repos/djetelina/cheznav/releases/339477897/assets",
-  "upload_url": "https://uploads.github.com/repos/djetelina/cheznav/releases/339477897/assets{?name,label}",
-  "html_url": "https://github.com/djetelina/cheznav/releases/tag/v0.3.0",
-  "id": 339477897,
+  "url": "https://api.github.com/repos/djetelina/cheznav/releases/479484275",
+  "assets_url": "https://api.github.com/repos/djetelina/cheznav/releases/479484275/assets",
+  "upload_url": "https://uploads.github.com/repos/djetelina/cheznav/releases/479484275/assets{?name,label}",
+  "html_url": "https://github.com/djetelina/cheznav/releases/tag/v0.4.0",
+  "id": 479484275,
   "author": {
     "login": "djetelina",
     "id": 6594163,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR4PYzs4UPAWJ",
-  "tag_name": "v0.3.0",
+  "node_id": "RE_kwDOR4PYzs4clFlz",
+  "tag_name": "v0.4.0",
   "target_commitish": "main",
-  "name": "v.0.3.0",
+  "name": "v0.4.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-06-15T10:45:47Z",
-  "updated_at": "2026-06-15T10:48:02Z",
-  "published_at": "2026-06-15T10:48:02Z",
+  "created_at": "2026-12-12T13:05:20Z",
+  "updated_at": "2026-12-12T13:10:07Z",
+  "published_at": "2026-12-12T13:10:07Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/djetelina/cheznav/tarball/v0.3.0",
-  "zipball_url": "https://api.github.com/repos/djetelina/cheznav/zipball/v0.3.0",
-  "body": "## Added\r\n\r\n- Auto-detect Textual theme from GTK settings (TEXTUAL_THEME env, GTK_THEME env, gtk-4.0/gtk-3.0 settings.ini)\r\n- Prefix matching for Catppuccin and Rose Pine GTK theme variants\r\n- New --chezmoi-config PATH CLI option to run cheznav with a custom chezmoi config file\r\n\r\n##Changed\r\n\r\n- All hardcoded colors replaced with theme-aware variables for cross-theme support\r\n- Unified background color across header, tabs, and tree panes\r\n\r\n## Fixed\r\n\r\n- Vim-style j/k keys now navigate the trees (advertised in the help screen but never bound)\r\n- Help screen keybindings corrected (directory expand/collapse is Space, and ←/→ switch panes)\r\n- `d` (diff) no longer just flickers when no pager is configured — falls back to a blocking pager (less -R, or more where less is unavailable) so the diff is actually shown (https://github.com/djetelina/cheznav/issues/3)\r\n- Help screen \"Diff View\" section corrected to describe the actual d shortcut (the in-app pane view it described never existed)"
+  "tarball_url": "https://api.github.com/repos/djetelina/cheznav/tarball/v0.4.0",
+  "zipball_url": "https://api.github.com/repos/djetelina/cheznav/zipball/v0.4.0",
+  "body": "## [0.4.0] - 2026-12-12\r\n\r\n### Added\r\n\r\n- New `cheznav info` subcommand for quickly diagnosing your setup. It prints the cheznav and chezmoi versions, whether chezmoi is installed, the detected chezmoi config file, and whether a source directory is initialized. It runs non-interactively (never launches the TUI), which also gives packagers a real command to smoke-test the install against.\r\n- Refresh on demand: press `R` (or pick \"Refresh\" in the `:` command palette) to re-read chezmoi state after changing files outside cheznav, such as `chezmoi apply` in another terminal or a `git checkout` in the source directory (#12)\r\n- New \"Diff all\" command in the `:` palette shows the full `chezmoi diff` for every drifted file in your pager, instead of one file at a time (#15). Externals are left out, since they are managed separately\r\n- Adding a directory now offers the file options too (Encrypt, Template, Autotemplate, Create), so `chezmoi add --encrypt --recursive <dir>` is possible from the TUI. The unused \"New\" option was removed from the add dialog (#10)\r\n\r\n### Changed\r\n\r\n- The managed-pane apply confirmation is now titled \"Apply file from source directory\" so it is clear the file is written from the chezmoi source to your home directory (#11)\r\n- The in-app help screen (`?`) now lists the `a`, `e`, `i` and `x` shortcuts, with `i` (ignore) and `x` (forget) grouped under \"Affects the whole repository\" since they change the ignore list and the managed set rather than a single file (#13)\r\n\r\n### Security\r\n\r\n- Fixed a shell command injection when viewing a file with `v`. The file path was interpolated unquoted into a shell command, so a filename containing shell metacharacters (for example in an extracted archive under `$HOME` or a cloned dotfiles repo) could run arbitrary commands as the user. `$PAGER` is now parsed with `shlex` and the path is passed as a single argument, with no shell involved. Affects 0.2.0 and 0.3.0."
 }
