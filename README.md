@@ -40,18 +40,18 @@ Total: **5,831** lines of code across **46** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 5 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 7 · **Open issues**: 2 · **Commits**: 37
+- **Releases**: 5 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 37
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 2 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-15 | 1 | 2 | 0 | 5 | 2 | 8 |
-| 90d | 2026-09-15 | 1 | 2 | 0 | 5 | 2 | 8 |
-| last180d | 2026-06-17 | 1 | 4 | 0 | 6 | 2 | 11 |
-| 360d | 2025-12-19 | 5 | 10 | 0 | 7 | 2 | 37 |
-| last720d | 2024-12-24 | 5 | 10 | 0 | 7 | 2 | 37 |
+| 30d | 2026-11-15 | 1 | 2 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-16 | 1 | 2 | 0 | 6 | 1 | 8 |
+| 90d | 2026-09-16 | 1 | 2 | 0 | 6 | 1 | 8 |
+| last180d | 2026-06-18 | 1 | 4 | 0 | 7 | 1 | 11 |
+| 360d | 2025-12-20 | 5 | 10 | 0 | 8 | 1 | 37 |
+| last720d | 2024-12-25 | 5 | 10 | 0 | 8 | 1 | 37 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for cheznav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:32:51Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:48:44Z._
